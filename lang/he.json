@@ -1,5 +1,7 @@
 {
     "TasksTimetable": {
+        "Introduction": "המשימות הבאות מתוזמנות לביצוע לפי זמן UTC הנוכחי: %s.",
+        "NothingScheduled": "אין משימות מתוזמנות",
         "ScheduledTasks": "משימות מתוזמנות"
     }
 }

@@ -1,1 +1,7 @@
-{}
+{
+    "TasksTimetable": {
+        "Introduction": "المهام التالية مجدولة للتنفيذ بناءً على الوقت الحالي بتوقيت UTC: %s.",
+        "NothingScheduled": "لا توجد مهام مجدولة",
+        "ScheduledTasks": "المهام المجدولة"
+    }
+}

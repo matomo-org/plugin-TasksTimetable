@@ -1,1 +1,7 @@
-{}
+{
+    "TasksTimetable": {
+        "Introduction": "Các tác vụ sau được lên lịch thực thi dựa trên giờ UTC hiện tại: %s.",
+        "NothingScheduled": "Không có tác vụ theo lịch",
+        "ScheduledTasks": "Tác vụ theo lịch"
+    }
+}

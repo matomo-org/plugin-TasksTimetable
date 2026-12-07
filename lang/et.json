@@ -1,6 +1,7 @@
 {
     "TasksTimetable": {
-        "ScheduledTasks": "Ajastatud tegevused",
-        "NothingScheduled": "Ajastatud tegevusi pole"
+        "Introduction": "Järgmiste ülesannete täitmine on ajastatud praeguse UTC aja põhjal: %s.",
+        "NothingScheduled": "Ajastatud tegevusi pole",
+        "ScheduledTasks": "Ajastatud tegevused"
     }
 }

@@ -1,1 +1,7 @@
-{}
+{
+    "TasksTimetable": {
+        "Introduction": "Az alábbi feladatok végrehajtása a jelenlegi UTC-idő alapján van ütemezve: %s.",
+        "NothingScheduled": "Nincsenek ütemezett feladatok",
+        "ScheduledTasks": "Ütemezett feladatok"
+    }
+}

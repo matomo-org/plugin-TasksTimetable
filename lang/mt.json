@@ -1,1 +1,7 @@
-{}
+{
+    "TasksTimetable": {
+        "Introduction": "Il-kompiti li ġejjin huma skedati biex jiġu eżegwiti abbażi tal-ħin UTC attwali: %s.",
+        "NothingScheduled": "L-ebda kompitu skedat",
+        "ScheduledTasks": "Kompiti Skedati"
+    }
+}

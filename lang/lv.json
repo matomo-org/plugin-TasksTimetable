@@ -1,1 +1,7 @@
-{}
+{
+    "TasksTimetable": {
+        "Introduction": "Šie uzdevumi ir ieplānoti izpildei atbilstoši pašreizējam UTC laikam: %s.",
+        "NothingScheduled": "Nav plānotu uzdevumu",
+        "ScheduledTasks": "Plānotie uzdevumi"
+    }
+}

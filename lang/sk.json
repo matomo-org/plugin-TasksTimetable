@@ -1,1 +1,7 @@
-{}
+{
+    "TasksTimetable": {
+        "Introduction": "Nasledujúce úlohy sú naplánované na vykonanie podľa aktuálneho času UTC: %s.",
+        "NothingScheduled": "Žiadne naplánované úlohy",
+        "ScheduledTasks": "Naplánované úlohy"
+    }
+}

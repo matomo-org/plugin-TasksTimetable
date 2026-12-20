@@ -1,1 +1,7 @@
-{}
+{
+    "TasksTimetable": {
+        "Introduction": "Eftirfarandi verkefni eru áætluð til keyrslu miðað við núverandi UTC tíma: %s.",
+        "NothingScheduled": "Engin áætluð verkefni",
+        "ScheduledTasks": "Áætluð verkefni"
+    }
+}

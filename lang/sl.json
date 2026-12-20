@@ -1,1 +1,7 @@
-{}
+{
+    "TasksTimetable": {
+        "Introduction": "Naslednja opravila so načrtovana glede na trenutni čas UTC: %s.",
+        "NothingScheduled": "Ni načrtovanih opravil",
+        "ScheduledTasks": "Načrtovana opravila"
+    }
+}

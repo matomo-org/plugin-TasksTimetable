@@ -1,6 +1,7 @@
 {
     "TasksTimetable": {
-        "ScheduledTasks": "وظایف برنامه ریزی شده",
-        "NothingScheduled": "بدون وظایف برنامه ریزی شده"
+        "Introduction": "وظایف زیر بر اساس زمان فعلی UTC برای اجرا زمان‌بندی شده‌اند: %s.",
+        "NothingScheduled": "بدون وظایف برنامه ریزی شده",
+        "ScheduledTasks": "وظایف برنامه ریزی شده"
     }
 }
